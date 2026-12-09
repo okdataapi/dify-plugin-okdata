@@ -6,8 +6,8 @@ identity:
     zh_Hans: 查找 okdata 接口（免费）
 description:
   human:
-    en_US: Search okdata's 230+ endpoints on 23 platforms by plain words in English or Chinese, with each one's price and parameters. This lookup is free.
-    zh_Hans: 用中文或英文描述你要的数据，在 23 个平台的 230 多个 okdata 接口里查找，返回价格和参数。查找免费。
+    en_US: Search okdata's 500+ endpoints on 69 platforms by plain words in English or Chinese, with each one's price and parameters. This lookup is free.
+    zh_Hans: 用中文或英文描述你要的数据，在 69 个平台的 500 多个 okdata 接口里查找，返回价格和参数。查找免费。
   llm: Free lookup. Find okdata endpoints for a data need described in plain words (English or Chinese), e.g. 'aliexpress product reviews', 'telegram channel messages', 'kuaishou video comments'. Returns endpoint ids with price, required and optional params. Then use the Call Any okdata Endpoint tool with that endpoint_id.
 parameters:
 - name: query

@@ -1,6 +1,6 @@
 # TikTok, YouTube, Instagram, X & Reddit Data for Dify (okdata)
 
-Public data from TikTok, YouTube, Instagram, X (Twitter), Reddit and Amazon for Dify workflows and agents, plus RedNote (Xiaohongshu), Douyin, WeChat, Bilibili and Weibo. Search videos, posts and products; read comments, reviews, profiles, transcripts and trending topics. One [okdata](https://okdata.online/?src=dify-plugin) API key covers 230+ endpoints on 23 platforms. You need no platform accounts, cookies or QR logins.
+Public data from TikTok, YouTube, Instagram, X (Twitter), Reddit and Amazon for Dify workflows and agents, plus RedNote (Xiaohongshu), Douyin, WeChat, Bilibili and Weibo. Search videos, posts and products; read comments, reviews, profiles, transcripts and trending topics. One [okdata](https://okdata.online/?src=dify-plugin) API key covers 500+ endpoints on 69 platforms. You need no platform accounts, cookies or QR logins.
 
 Pay per call, no subscription. Every endpoint has its own price, and new accounts get trial credit.
 
@@ -43,7 +43,7 @@ Pay per call, no subscription. Every endpoint has its own price, and new account
 | WeChat Official Account Articles | An account's published articles, newest first | $0.02 |
 | WeChat Article Reads and Likes | Reads, likes, shares, saves and comments of an article | $0.02 |
 | Weibo Hot Search | The current hot search list | $0.002 |
-| Find an okdata Endpoint | Any of the 230+ endpoints, found by plain words, with price and parameters | free |
+| Find an okdata Endpoint | Any of the 500+ endpoints, found by plain words, with price and parameters | free |
 | Call Any okdata Endpoint | Any endpoint by id: Telegram, AliExpress, Meta Ad Library, Google Ads Transparency, Bilibili, Kuaishou, Zhihu, WeChat Channels, Taobao, 1688, Xianyu and more | the endpoint's price |
 
 Prices are per call at release; each page of results is a separate call. Live prices and every endpoint's fields: [okdata.online/apis](https://okdata.online/apis/?src=dify-plugin).

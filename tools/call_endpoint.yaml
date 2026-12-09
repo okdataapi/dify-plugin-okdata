@@ -6,8 +6,8 @@ identity:
     zh_Hans: 调用任意 okdata 接口
 description:
   human:
-    en_US: Call any of okdata's 230+ endpoints by its id, such as aliexpress.products.search, telegram.channels.messages.list or kuaishou.videos.search, with parameters as JSON. Billed per call at the endpoint's price.
-    zh_Hans: 按接口 ID 调用 okdata 的 230 多个接口中的任意一个（如 bilibili.trends.list、kuaishou.videos.search），参数用 JSON 传。按该接口的价格按次计费。
+    en_US: Call any of okdata's 500+ endpoints by its id, such as aliexpress.products.search, telegram.channels.messages.list or kuaishou.videos.search, with parameters as JSON. Billed per call at the endpoint's price.
+    zh_Hans: 按接口 ID 调用 okdata 的 500 多个接口中的任意一个（如 bilibili.trends.list、kuaishou.videos.search），参数用 JSON 传。按该接口的价格按次计费。
   llm: 'Call any okdata endpoint by id with its parameters. Look up the id and the parameters first with the free Find an okdata Endpoint tool. Paging: pass next_cursor from the previous result as params.cursor. Billed per call at the endpoint''s price; a call that could cost more than the configured price cap is refused before it runs.'
 parameters:
 - name: endpoint_id
