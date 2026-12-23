@@ -229,7 +229,7 @@ CHARGING_RULE_PHRASES = (
     "bills nothing", "cost nothing", "costs nothing", "billed even", "billed again", "is billed when", "not billed",
     "refund", "no call is billed", "不扣钱", "不扣费", "照常计费", "再扣", "也一样", "退款",
 )
-STALE_COUNTS = ("17 platforms", "200+", "17 个平台", "200 多个")
+STALE_COUNTS = ("17 platforms", "200+", "17 个平台", "200 多个", "76 platforms", "570+", "76 个平台", "570 多个")
 
 
 @pytest.mark.parametrize("path", LISTING_FILES, ids=lambda p: p.name)
