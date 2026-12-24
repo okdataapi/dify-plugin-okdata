@@ -2,7 +2,7 @@
 
 给 Dify 工作流和智能体用的平台公开数据。搜小红书笔记、抖音视频和公众号文章，拉评论，看抖音热搜和微博热搜，查公众号文章的阅读数和点赞数。TikTok、YouTube、Instagram、X、Reddit 和亚马逊也有专门的工具：搜视频和帖子、拉评论、看账号、取字幕、看趋势，搜商品和看买家评论。
 
-一个 [okdata](https://okdata.online/zh/?src=dify-plugin) Key 能调 130 个平台的 1100 多个接口，不需要平台账号、Cookie，也不用扫码。按次付费，不用订阅，每个接口单独定价，新账号有试用额度。
+一个 [okdata](https://okdata.online/zh/?src=dify-plugin) Key 能调 130 多个平台的 1,200 多个接口，不需要平台账号、Cookie，也不用扫码。按次付费，不用订阅，每个接口单独定价，新 key 自带 $0.20 试用额度。
 
 - 源码：https://github.com/okdataapi/dify-plugin-okdata
 - English README: [README.md](../README.md)
@@ -42,14 +42,14 @@
 | Reddit 帖子评论 | 帖子下的评论，连同前几层回复 | $0.002 / 次 |
 | 亚马逊商品搜索 | 22 个国家站点按关键词搜商品，带价格、星级和上月购买量 | $0.006 / 次 |
 | 亚马逊商品评论 | 商品页上展示的评论，最多 10 条 | $0.006 / 次 |
-| 查找 okdata 接口（免费） | 用中文或英文描述需求，在 1100 多个接口里找，带价格和参数 | 免费 |
+| 查找 okdata 接口（免费） | 用中文或英文描述需求，在 1,200 多个接口里找，带价格和参数 | 免费 |
 | 调用任意 okdata 接口 | 按 ID 调用任意接口：B站、快手、知乎、视频号、淘宝、1688、闲鱼、速卖通、Telegram、Meta 和 Google 广告库等 | 按该接口价格 |
 
 单价是发布时的价格，翻一页就是一次调用。实时价格和每个接口的字段：[okdata.online/zh/apis](https://okdata.online/zh/apis/?src=dify-plugin)。
 
 ## 配置
 
-1. 在 [okdata.online](https://okdata.online/zh/signup/?src=dify-plugin) 用邮箱注册。新账号有试用额度，控制台会自动生成第一个 API Key（以 `okd_` 开头）。支付宝、微信、银行卡都能充值。
+1. 在 [okdata.online](https://okdata.online/zh/signup/?src=dify-plugin) 用邮箱注册。控制台会自动生成第一个 API Key（以 `okd_` 开头），新 key 自带 $0.20 试用额度。支付宝、微信、银行卡都能充值。
 2. 在 Dify 插件市场安装本插件（[插件市场页面](https://marketplace.dify.ai/plugin/okdata/okdata)），在 **工具** 里打开它，选择授权并粘贴 API Key。Dify 会读一次余额来检查这个 Key。
 3. 把工具加进工作流或智能体，运行。
 

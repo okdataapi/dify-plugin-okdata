@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 from decimal import Decimal
 from pathlib import Path
 
@@ -229,7 +230,7 @@ CHARGING_RULE_PHRASES = (
     "bills nothing", "cost nothing", "costs nothing", "billed even", "billed again", "is billed when", "not billed",
     "refund", "no call is billed", "不扣钱", "不扣费", "照常计费", "再扣", "也一样", "退款",
 )
-STALE_COUNTS = ("17 platforms", "200+", "17 个平台", "200 多个", "76 platforms", "570+", "76 个平台", "570 多个")
+STALE_COUNTS = ("17 platforms", "200+", "17 个平台", "200 多个", "76 platforms", "570+", "76 个平台", "570 多个", "130 platforms", "1,100+", "130 个平台", "1100 多个")
 
 
 @pytest.mark.parametrize("path", LISTING_FILES, ids=lambda p: p.name)
@@ -237,7 +238,8 @@ def test_listing_text_follows_the_listing_rules(path):
     text = path.read_text(encoding="utf-8")
     lowered = text.lower()
     assert not [p for p in CHARGING_RULE_PHRASES if p in lowered]
-    assert not [c for c in STALE_COUNTS if c in text]
+    # Whole numbers only: the stale 200+ must not match today's 1,200+.
+    assert not [c for c in STALE_COUNTS if re.search(rf"(?<![\d,]){re.escape(c)}", text)]
     assert "\u2014" not in text  # no em dashes
 
 
